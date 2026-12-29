@@ -420,6 +420,35 @@
       "explicit_choice": true,
       "clean_variant": 0,
       "exemplar_count": 0
+    },
+    {
+      "media_item_id": "1WQfZahnSb8VBN26-UU621p23VYYV2Ja8",
+      "filename": "messageImage_1795070191579.jpg",
+      "published_at": "2026-12-29T00:11:58.092593+00:00",
+      "instagram_media_id": "18675551281063790",
+      "permalink": "https://www.instagram.com/p/Dhgwq8yDy3R/",
+      "chosen_variant": 6,
+      "chosen_caption": "我都探頭了。\n肉泥還不拿過來嗎。\n\nPopped my head out already.\nWhere is the treat?",
+      "chosen_hashtags": [
+        "#三花貓",
+        "#貓咪",
+        "#catsofinstagram",
+        "#傲嬌貓"
+      ],
+      "rejected_captions": [
+        "椅背後面沒什麼好待的。\n不過既然視野不錯，就先不下來了。\n\nNothing special about hiding behind the chair.\nThe view is acceptable, so I am staying.",
+        "只露出一半的頭，在統計上被抓到的機率就只有五成。\n\nOnly showing half the head cuts the risk of getting caught by fifty percent.",
+        "眼睛瞪得這麼大，肉泥還不拿出來嗎。\n\nMy pupils are this wide and still no treats in sight?",
+        "本來沒打算冒出來。\n你探頭是在看什麼。\n\nDidn't plan on popping up.\nWhat are you peeking at?",
+        "只露出一顆頭最省力氣。\n螢幕對面的要不要試試看？\n\nSticking just the head out saves energy.\nCare to try it behind your screen?",
+        "沒打算看你在幹嘛。\n不過探出這顆頭的角度挺好看的。\n\nNot really checking on you.\nMy head just looks good popping out like this.",
+        "只露出一半不算被抓到。\n\nIf only half my head is showing, technically I am invisible.",
+        "瞳孔都放到最大了。\n肉泥還不拿出來嗎。\n\nMy pupils are fully dilated.\nWhere is the treat already?"
+      ],
+      "photo_description": "一隻三花貓從灰色布質椅背後方探出上半部頭部，瞳孔放大並直視正前方鏡頭。背景為室內辦公隔間與米色牆面，光線柔和且貓咪五官細節清晰對焦。",
+      "explicit_choice": true,
+      "clean_variant": 2,
+      "exemplar_count": 8
     }
   ]
 }
